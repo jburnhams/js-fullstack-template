@@ -259,7 +259,7 @@ The included GitHub Actions workflow (`.github/workflows/ci.yml`) runs on:
 
 Pipeline steps:
 1. Checkout code
-2. Setup Node.js (tests against versions 20.x, 22.x, 24.x, 25.x)
+2. Setup Node.js (Node.js 26)
 3. Install dependencies
 4. Build project
 5. Run tests
