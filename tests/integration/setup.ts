@@ -33,6 +33,7 @@ beforeAll(async () => {
 
   // Polyfill fetch to hit the Miniflare via dispatchFetch for relative paths
   const originalFetch = globalThis.fetch;
+  Object.defineProperty(globalThis, "fetch", { value: globalThis.fetch, writable: true, configurable: true });
   globalThis.fetch = async (input, init) => {
     let urlStr = typeof input === "string" ? input : input instanceof URL ? input.toString() : input instanceof Request ? input.url : "";
 
