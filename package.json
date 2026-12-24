@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.12.0"
   },
   "scripts": {
     "build": "npm run build:frontend",
@@ -19,32 +19,32 @@
     "test:browser": "playwright test -c playwright.config.ts"
   },
   "dependencies": {
-    "@hono/node-server": "^1.19.7",
-    "hono": "^4.11.3",
-    "react": "^19.2.3",
-    "react-dom": "^19.2.3",
-    "tsx": "^4.21.0"
+    "@hono/node-server": "^2.1.13",
+    "hono": "^5.0.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20251231.0",
+    "@cloudflare/workers-types": "^5.20261217.1",
     "@playwright/test": "^1.66.1",
-    "@tailwindcss/vite": "^4.1.18",
+    "@tailwindcss/vite": "^4.3.5",
     "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/react": "^16.3.1",
-    "@types/react": "^19.2.7",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^5.1.2",
-    "@vitest/coverage-v8": "^4.0.16",
-    "autoprefixer": "^10.4.23",
-    "happy-dom": "^16.3.0",
-    "jsdom": "^27.4.0",
-    "miniflare": "^4.20251217.0",
-    "msw": "^2.7.0",
-    "postcss": "^8.5.6",
-    "tailwindcss": "^4.1.18",
-    "typescript": "^5.9.3",
-    "vite": "^7.3.0",
-    "vitest": "^4.0.16",
-    "wrangler": "^4.54.0"
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitest/coverage-v8": "^4.1.10",
+    "autoprefixer": "^10.7.1",
+    "happy-dom": "^20.8.0",
+    "jsdom": "31.2.0",
+    "miniflare": "^4",
+    "msw": "^2.15.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5",
+    "vitest": "^4.1.10",
+    "wrangler": "^4.176.2"
   }
 }
