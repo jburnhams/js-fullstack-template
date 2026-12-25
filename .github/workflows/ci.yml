@@ -23,12 +23,13 @@ jobs:
           node-version: 26.x
           cache: npm
       - run: npm ci
-      - run: npm run test:unit-node
-      - if: ${{ !cancelled() }}
-        run: npm run test:unit-dom
-      - if: ${{ !cancelled() }}
-        run: npm run test:integration
       - run: npx playwright install --with-deps
-      - run: npm run build:frontend
-      - if: ${{ !cancelled() }}
+      - id: setup
+        run: npm run build:frontend
+      - run: npm run test:unit-node
+      - if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        run: npm run test:unit-dom
+      - if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        run: npm run test:integration
+      - if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: npm run test:browser
