@@ -19,14 +19,14 @@
     "test:browser": "playwright test -c playwright.config.ts"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.13",
+    "@hono/node-server": "^2.2.0",
     "hono": "^5.0.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tsx": "^4.23.16"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261217.1",
+    "@cloudflare/workers-types": "^5.20261223.1",
     "@playwright/test": "^1.66.1",
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/jest-dom": "^6.9.1",
@@ -43,8 +43,8 @@
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^4.1.10",
-    "wrangler": "^4.176.2"
+    "wrangler": "^4.177.0"
   }
 }
